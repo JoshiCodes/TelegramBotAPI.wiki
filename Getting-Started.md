@@ -1,0 +1,13 @@
+# Create a Bot
+
+To getting started with the Telegram Bot API, you need to create a Telegram Bot.<br>
+You can do this <a href="https://core.telegram.org/bots/faq#how-do-i-create-a-bot">here</a>.<br>
+
+# Implement the Bot API
+
+Currently, the only Method to use the API is to download the latest release file <a>here</a> and add it to your IntelliJ Project.<br>
+In the Future i will add the API to a maven repository.<br>
+
+# Create the Bot Class
+
+To use the API, you need a class wich extends the `TelegramAPI` class.

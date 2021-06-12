@@ -8,28 +8,26 @@ You can do this <a href="https://core.telegram.org/bots/faq#how-do-i-create-a-bo
 Current version:
 <p><img src="https://img.shields.io/github/v/release/JoshiCodes/TelegramBotAPI?include_prereleases&label=version"></p>
 To implement the Project as Dependency in your Maven Project, you can downoad the lastest release <a href="https://github.com/JoshiCodes/TelegramBotAPI/releases/latest">here</a> or you can add the Dependency as an maven dependency. To do this, add the following:
-```maven
 
-    <repositories>
-        ...
-        <repository>
-            <id>repo.joshi.codes</id>
-            <name>Joshi.Codes Repo</name>
-            <url>https://repo.joshi.codes</url>
-        </repository>
-        ...
-    </repositories>
+```pom
+<repositories>
+    ...
+    <repository>
+        <id>repo.joshi.codes</id>
+        <url>https://repo.joshi.codes</url>
+    </repository>
+    ...
+</repositories>
 
-    <dependencies>
-        ...
-        <dependency>
-            <groupId>de.joshizockt</groupId>
-            <artifactId>TelegramBotAPI</artifactId>
-            <version><latest version></version>
-        </dependency>
-        ...
-    </dependencies>
-
+<dependencies>
+    ...
+    <dependency>
+        <groupId>de.joshizockt</groupId>
+        <artifactId>TelegramBotAPI</artifactId>
+        <version>VERSION</version>
+    </dependency>
+    ...
+</dependencies>
 ```
 You also need to add Pengrad's Telegram API. You can get these <a href="https://github.com/pengrad/java-telegram-bot-api">here</a>.
 

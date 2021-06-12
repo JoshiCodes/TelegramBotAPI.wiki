@@ -23,7 +23,7 @@ To implement the Project as Dependency in your Maven Project, you can downoad th
         <dependency>
             <groupId>de.joshizockt</groupId>
             <artifactId>TelegramBotAPI</artifactId>
-            <version>0.8</version>
+            <version><latest version></version>
         </dependency>
         ...
     </dependencies>

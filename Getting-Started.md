@@ -5,8 +5,30 @@ You can do this <a href="https://core.telegram.org/bots/faq#how-do-i-create-a-bo
 
 # Implement the Bot API
 
-Currently, the only Method to use the API is to download the latest release file <a>here</a> and add it to your Project.<br>
-In the Future i will add the API to a maven repository.<br>
+To implement the Project as Dependency in your Maven Project, you can downoad the lastest release <a href="https://github.com/JoshiCodes/TelegramBotAPI/releases/latest">here</a> or you can add the Dependency as an maven dependency. To do this, add the following:
+```maven
+
+    <repositories>
+        ...
+        <repository>
+            <id>repo.joshi.codes</id>
+            <name>Joshi.Codes Repo</name>
+            <url>https://repo.joshi.codes</url>
+        </repository>
+        ...
+    </repositories>
+
+    <dependencies>
+        ...
+        <dependency>
+            <groupId>de.joshizockt</groupId>
+            <artifactId>TelegramBotAPI</artifactId>
+            <version>0.8</version>
+        </dependency>
+        ...
+    </dependencies>
+
+```
 You also need to add Pengrad's Telegram API. You can get these <a href="https://github.com/pengrad/java-telegram-bot-api">here</a>.
 
 # Create the Bot Class

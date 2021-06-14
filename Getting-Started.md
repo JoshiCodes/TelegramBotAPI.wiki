@@ -6,7 +6,8 @@ You can do this <a href="https://core.telegram.org/bots/faq#how-do-i-create-a-bo
 # Implement the Bot API
 
 Current version:
-<p><img src="https://img.shields.io/github/v/release/JoshiCodes/TelegramBotAPI?include_prereleases&label="></p>
+<img src="https://img.shields.io/github/v/release/JoshiCodes/TelegramBotAPI?include_prereleases&label="><br>
+
 To implement the Project as Dependency in your Maven Project, you can downoad the lastest release <a href="https://github.com/JoshiCodes/TelegramBotAPI/releases/latest">here</a> or you can add the Dependency as an maven dependency. To do this, add the following:
 
 ```pom
